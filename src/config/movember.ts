@@ -17,7 +17,7 @@ export interface MovemberCampaign {
 export const movember: MovemberCampaign = {
   enabled: true,
   year: 2026,
-  kmDone: 123.9,
+  kmDone: 142.5,
   kmGoal: 120,
   donationDone: 145,
   donationGoal: 200,
